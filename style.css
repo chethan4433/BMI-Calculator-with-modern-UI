@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f3f8f5;
+    color: #1e2f2a;
+}
+
+/* Header */
+.header {
+    background: #1b5e4b;
+    color: #fff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Description */
+.description {
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 0 15px;
+}
+
+/* Calculator */
+.calculator-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.calculator-card {
+    background: #ffffff;
+    max-width: 420px;
+    width: 100%;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+
+.calculator-card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #9bcbb8;
+    border-radius: 5px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2e7d63;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #256b54;
+}
+
+/* Result */
+.result {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* BMI Category Colors */
+.underweight { background: #e0f2f1; color: #00695c; }
+.normal { background: #e8f5e9; color: #2e7d32; }
+.overweight { background: #fff3e0; color: #ef6c00; }
+.obese { background: #fdecea; color: #c62828; }
+
+/* Calories Table */
+.calories-section {
+    margin-top: 25px;
+    display: none;
+}
+
+.calories-section h3 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #cfd8dc;
+    text-align: center;
+}
+
+th {
+    background: #e0f2f1;
+}
+
+/* Footer */
+.footer {
+    background: #1b5e4b;
+    color: #dcedc8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BMI Calculator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>BMI Calculator</h1>
+        <p>Healthy Body, Better Life</p>
+    </header>
+
+    <!-- Description -->
+    <section class="description">
+        <h2>What is BMI?</h2>
+        <p>
+            Body Mass Index (BMI) is a simple measurement using your height and weight
+            to estimate whether your body weight is healthy. It helps identify
+            underweight, normal weight, overweight, and obesity categories.
+        </p>
+    </section>
+
+    <!-- Calculator -->
+    <main class="calculator-container">
+        <div class="calculator-card">
+            <h2>Calculate Your BMI</h2>
+
+            <div class="input-group">
+                <label>Weight (kg)</label>
+                <input type="number" id="weight">
+            </div>
+
+            <div class="input-group">
+                <label>Height (cm)</label>
+                <input type="number" id="height">
+            </div>
+
+            <button onclick="calculateBMI()">Calculate</button>
+
+            <!-- BMI Result -->
+            <div id="result" class="result"></div>
+
+            <!-- Calories Table -->
+            <div id="caloriesSection" class="calories-section">
+                <h3>Daily Calories Recommendation</h3>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Goal</th>
+                            <th>Calories / Day</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Maintain Weight</td>
+                            <td id="maintain"></td>
+                        </tr>
+                        <tr>
+                            <td>Reduce Weight</td>
+                            <td id="reduce"></td>
+                        </tr>
+                        <tr>
+                            <td>Gain Weight</td>
+                            <td id="gain"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 BMI Calculator</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
